@@ -1,5 +1,6 @@
 # Tiltorotor Mechanical design
-[![Samolocik](resources\img\samolot.png)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+
+<img src="resources\img\samolot.png">
 
 ## Rules
 1. Thou shall not steal
