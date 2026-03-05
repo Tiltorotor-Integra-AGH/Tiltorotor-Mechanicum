@@ -1,4 +1,4 @@
-# Tiltorotor
+# Tiltorotor Mechanical design
 [![Samolocik](resources\img\samolot.png)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 ## Rules
@@ -14,4 +14,56 @@
 #### 2. Using long curing, toxic, volatile chemicals shall be minimized.
   We share one space with the rest of Integra, and don't any form of fume extractor.
 
+## Tools used
+- Github
+- XFLR5
+- AVL
+- SOLIDWORKS
+- coś z cfd jakiś ansys albo openFOAM ale to potem
+
+## Design requirements
+Kinda eyeballed but wtv
+| Lp.    | Requirement | Value |
+| -------- | ------- | ------- |
+| 1.   | MTOW    |5 kg
+| 2. | max payload weight    |1 kg
+| 3.    | $v_{stall}$    | 9 $\frac{m}{s}$
+| 4.    | $v_{cruise}$    | 13 $\frac{m}{s}$
+| 5.    | $v_{max}$    | 30 $\frac{m}{s}$
+
+## Mission profile
+                          cruising
+                          _______
+                          |     |
+                          |     |
+    vertical take off    _|     |_  vertical landing
+It starts, it flies, it goes down.
+Dropping off some kind of payload is not being considered for now.
+
+Assuming:
+
+- Chord = 0.35m
+- *v* = 1.5111 × 10<sup>-5</sup> $\frac{m^2}{s}$
+
+
+| Lp.    | Speed | Value |Reynold's number |
+| -------- | ------- | ------- |------- |
+| 1.   | $v_{stall}$    |9  $\frac{m}{s}$| 208,457
+| 2. | $v_{cruise}$    |13 $\frac{m}{s}$| 301,105
+| 3.    | $v_{max}$    | 30 $\frac{m}{s}$| 694,858
+
+
+
+
+
+## Design details
+- Tail: inverse V
+- Wingspan: 1.75m
+- length: 1.1m
+- Sweep: 0°
+- Airfoil: NACA23015/E216/S1223
+- Wingshape: rectangular
+- Wing Aspect ratio: 5
+- MAC: 0.35m
+- dihedral: 3°
 
