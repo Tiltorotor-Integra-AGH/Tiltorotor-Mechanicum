@@ -25,8 +25,8 @@
 Kinda eyeballed but wtv
 | Lp.    | Requirement | Value |
 | -------- | ------- | ------- |
-| 1.   | MTOW    |5 kg
-| 2. | max payload weight    |1 kg
+| 1.   | MTOW    |4 kg
+| 2. | max payload weight    |- kg
 | 3.    | $v_{stall}$    | 9 $\frac{m}{s}$
 | 4.    | $v_{cruise}$    | 13 $\frac{m}{s}$
 | 5.    | $v_{max}$    | 30 $\frac{m}{s}$
@@ -58,12 +58,13 @@ Assuming:
 
 ## Design details
 - Tail: inverse V
+- Tail to wing distance: 1.2m
 - Wingspan: 1.75m
-- length: 1.1m
 - Sweep: 0°
-- Airfoil: NACA23015/E216/S1223
+- Airfoil: E216 (http://airfoiltools.com/airfoil/details?airfoil=e216-il)
 - Wingshape: rectangular
 - Wing Aspect ratio: 5
 - MAC: 0.35m
 - dihedral: 3°
+- wing incidence 2°
 
