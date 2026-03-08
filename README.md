@@ -1,6 +1,9 @@
 # Tiltorotor Mechanical design
 
-<img src="resources\img\samolot.png">
+<a href="https://shattereddisk.github.io/rickroll/rickroll.mp4">
+<img src="resources/img/samolot.png">
+</a>
+*click for animation to play*
 
 ## Rules
 1. Thou shall not steal
@@ -21,6 +24,7 @@
 - AVL
 - SOLIDWORKS
 - coś z cfd jakiś ansys albo openFOAM ale to potem
+- Excel: https://aghedupl-my.sharepoint.com/:x:/g/personal/gladyszymon_student_agh_edu_pl/IQAjHLhgu4upSJNGXPfSpfugAWqesie8tG2Nlbl-DN3BQ8o?e=WeLeT4
 
 ## Design requirements
 Kinda eyeballed but wtv
@@ -43,15 +47,15 @@ Dropping off some kind of payload is not being considered for now.
 
 Assuming:
 
-- Chord = 0.35m
+- Chord = 0.3m
 - *v* = 1.5111 × 10<sup>-5</sup> $\frac{m^2}{s}$
 
 
 | Lp.    | Speed | Value |Reynold's number |
 | -------- | ------- | ------- |------- |
-| 1.   | $v_{stall}$    |9  $\frac{m}{s}$| 208,457
-| 2. | $v_{cruise}$    |13 $\frac{m}{s}$| 301,105
-| 3.    | $v_{max}$    | 30 $\frac{m}{s}$| 694,858
+| 1.   | $v_{stall}$    |9  $\frac{m}{s}$| 208 457
+| 2. | $v_{cruise}$    |13 $\frac{m}{s}$| 301 105
+| 3.    | $v_{max}$    | 30 $\frac{m}{s}$| 694 858
 
 
 
@@ -59,7 +63,9 @@ Assuming:
 
 ## Design details
 - Tail: inverse V
-- Tail to wing distance: 1.2m
+- Tail tilt angle: -0.5°
+- Tail to wing distance: 1,1m
+- Tail airfoil: NACA0010
 - Wingspan: 1.75m
 - Sweep: 0°
 - Airfoil: E216 (http://airfoiltools.com/airfoil/details?airfoil=e216-il)
@@ -68,4 +74,23 @@ Assuming:
 - MAC: 0.35m
 - dihedral: 3°
 - wing incidence 2°
+
+## Analysis
+
+### Airfoil
+
+### Stability
+
+#### Pitching moment
+<img src="resources/Analysis/CM(Alpha)_T2.png" style="width: 20vw;" />
+<img src="resources/Analysis/CL(Alpha)_T2.png" style="width: 20vw;" />
+<img src="resources/Analysis/CLCD(Alpha)_T2.png" style="width: 20vw;" />
+<br>
+Cm = 0 dla ~0°
+<br>
+Cl dla 0° > 0
+<br>
+CL/CD dla 0° blisko piku
+¯\_(ツ)_/¯
+
 
