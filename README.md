@@ -77,20 +77,9 @@ Assuming:
 
 ## Analysis
 
-### Airfoil
+ - XNP: 0.1938 m
+ - CoG.x =  0.1063 m
 
-### Stability
-
-#### Pitching moment
-<img src="resources/Analysis/CM(Alpha)_T2.png" style="width: 20vw;" />
-<img src="resources/Analysis/CL(Alpha)_T2.png" style="width: 20vw;" />
-<img src="resources/Analysis/CLCD(Alpha)_T2.png" style="width: 20vw;" />
-<br>
-Cm = 0 dla ~0°
-<br>
-Cl dla 0° > 0
-<br>
-CL/CD dla 0° blisko piku
-¯\_(ツ)_/¯
+SM = $\frac{0.1938-0.1063}{0.35}$ &approx; 26,3%
 
 
