@@ -82,4 +82,40 @@ Assuming:
 
 SM = $\frac{0.1938-0.1063}{0.35}$ &approx; 26,3%
 
+----
+<a href="https://shattereddisk.github.io/rickroll/rickroll.mp4">
+<img src="resources/Analysis/Cm(Alpha).png" width="100vw">
+</a>
+<a href="https://shattereddisk.github.io/rickroll/rickroll.mp4">
+<img src="resources/Analysis/CL(Alpha).png" width="100vw">
+</a>
+<a href="https://shattereddisk.github.io/rickroll/rickroll.mp4">
+<img src="resources/Analysis/CLCD(Alpha).png" width="100vw">
+</a>
 
+Cm equals ~0 fir ~0°<br>
+Slope Cm(alpha) < 0 - yeeyyy stability<br>
+CL(~0°) > 0 - plane should fly<br>
+CL/CD(~0°) blisko piku - yeyyy eficiency
+
+---
+<a href="https://shattereddisk.github.io/rickroll/rickroll.mp4">
+<img src="resources/Analysis/locus_-2_late.png" width="200vw">
+</a>
+Example root locus figure (lateral)
+
+Looks as it should. The positive half-plane points close to the axis, nice
+
+<a href="https://shattereddisk.github.io/rickroll/rickroll.mp4">
+<img src="resources/Analysis/locus_-2_longi.png" width="200vw">
+</a>
+Example root locus figure (longitudinal)
+
+Could be better, but at least all the roots have negative real part.
+
+<a href="https://shattereddisk.github.io/rickroll/rickroll.mp4">
+<img src="resources/Analysis/response_-2_longi_mode2_u.png" width="200vw">
+</a>
+Example time response figure (longitudinal mode 2)
+
+Nice, sub 1 second response.
